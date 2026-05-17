@@ -1,0 +1,5 @@
+cluster,price_eur_capped,accommodates,bedrooms,distance_to_sol_km,estimated_occupancy_l365d,amenities_count,review_scores_rating,count,median_price,median_revenue,pct_legal,pct_centro
+0,116.06,3.08,1.23,3.02,30.56,21.07,2.81,441,91.0,1548.0,24.9,37.0
+1,104.29,2.92,1.11,2.29,224.45,33.88,4.75,5469,100.0,21930.0,36.8,51.8
+2,105.8,2.73,1.06,3.18,59.21,24.53,4.66,6131,100.0,4230.0,33.1,35.4
+3,277.91,6.44,2.75,1.95,128.7,34.76,4.7,2374,238.0,27228.0,40.4,55.1

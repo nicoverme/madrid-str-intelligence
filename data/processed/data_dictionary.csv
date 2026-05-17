@@ -1,0 +1,53 @@
+variable,description,type,origin
+id,Unique listing ID from Airbnb,int,Original
+host_id,Host ID,int,Original
+host_since,Date when the host joined,datetime,Original
+neighbourhood_cleansed,Neighborhood (clean name),str,Original
+neighbourhood_group_cleansed,District (clean name),str,Original
+latitude,Latitude,float,Original
+longitude,Longitude,float,Original
+property_type,Detailed property type,str,Original
+room_type,Room type,str,Original
+accommodates,Capacity (number of guests),int,Original
+license,Raw license value (messy),str,Original
+price_eur,Price per night in EUR (cleaned),float,Cleaned
+price_eur_capped,Price capped at the 99th percentile,float,Cleaned
+bedrooms,Bedrooms (with imputation),float,Cleaned
+beds,Beds (with imputation),float,Cleaned
+bathrooms_num,Bathrooms (numeric),float,Cleaned
+is_shared_bathroom,Whether the bathroom is shared,bool,Cleaned
+host_response_rate_num,Host response rate (0-1),float,Cleaned
+host_acceptance_rate_num,Host acceptance rate (0-1),float,Cleaned
+host_is_superhost,Is Superhost,bool,Cleaned
+host_portfolio_size,Number of listings of the host,int,Engineered
+host_segment,Host category by portfolio size,str,Engineered
+host_portfolio_revenue,Total estimated revenue of the host,float,Engineered
+years_as_host,Years since the host joined,float,Engineered
+host_response_time_ord,"Response time ordinal (1=fast, 5=slow/NA)",int,Engineered
+distance_to_sol_km,Distance to Puerta del Sol in km,float,Engineered
+reside_risk_zone,Plan RESIDE risk zone (HIGH/MEDIUM/LOW),str,Engineered
+compliance_status,License classification,str,Engineered
+is_likely_legal,Whether the listing looks legally compliant,bool,Engineered
+is_active,Whether the listing is really active,bool,Engineered
+adr_per_person,ADR per person,float,Engineered
+price_vs_neighbor_median,Price vs local median (ratio),float,Engineered
+price_position,Position in the local market,str,Engineered
+revenue_per_bedroom,Estimated revenue per bedroom,float,Engineered
+amenities_count,Number of amenities,int,Engineered
+estimated_occupancy_l365d,Estimated occupancy (last 365 days),int,Inside Airbnb
+estimated_revenue_l365d,"Estimated revenue (EUR, last 365 days)",float,Inside Airbnb
+has_wifi,Whether the listing has 'Wifi',bool,Engineered
+has_air_conditioning,Whether the listing has 'Air conditioning',bool,Engineered
+has_kitchen,Whether the listing has 'Kitchen',bool,Engineered
+has_washer,Whether the listing has 'Washer',bool,Engineered
+has_dryer,Whether the listing has 'Dryer',bool,Engineered
+has_dishwasher,Whether the listing has 'Dishwasher',bool,Engineered
+has_tv,Whether the listing has 'TV',bool,Engineered
+has_elevator,Whether the listing has 'Elevator',bool,Engineered
+has_heating,Whether the listing has 'Heating',bool,Engineered
+has_hair_dryer,Whether the listing has 'Hair dryer',bool,Engineered
+has_free_parking,Whether the listing has 'Free parking',bool,Engineered
+has_pool,Whether the listing has 'Pool',bool,Engineered
+has_gym,Whether the listing has 'Gym',bool,Engineered
+has_hot_tub,Whether the listing has 'Hot tub',bool,Engineered
+has_workspace,Whether the listing has 'Workspace',bool,Engineered
